@@ -80,8 +80,9 @@ python MP3.py
    https://www.youtube.com/watch?v=dQw4w9WgXcQ, https://www.youtube.com/watch?v=jNQXAC9IVRw
    ```
 3. Press Enter to start the download and conversion process
-4. The MP3 files will be saved in the `output` folder
-5. Press Enter again to exit the application
+4. **Optional**: If you have videos already in the `temp_downloads` folder from a previous run, you can simply press Enter (without entering links) to convert those videos
+5. The MP3 files will be saved in the `output` folder
+6. Press Enter again to exit the application
 
 ## File Structure
 
